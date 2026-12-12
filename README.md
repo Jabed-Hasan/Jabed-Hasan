@@ -102,6 +102,29 @@ A multilingual AI concierge (English, Malay, Chinese) that answers hotel guests 
   </tr>
 </table>
 
+### 🥟 Dolly Dim Sum: Restaurant CRM & Loyalty Platform
+
+A CRM, loyalty program and member app for a restaurant chain, connected to the outlets' POS.
+
+- 👥 **Staff CRM:** member records, segments, campaigns, journeys, a marketing calendar, reports and role-based access per outlet
+- 🎁 **Loyalty:** points ledger, stamp cards, membership tiers, vouchers, rewards and referrals
+- 📱 **Member app:** web plus native iOS/Android, with a QR card, balance, rewards, offers and feedback
+- 🧾 **POS integration:** ePoint's POS API covering checkout, refunds and end-of-day, with no double rewards; SDKs in 8 languages
+- 📣 **Messaging:** WhatsApp, email, SMS, push and in-app banners, all respecting consent and opt-outs
+- 🚦 **DevOps:** a CI/CD gate covering tests, accessibility and design checks, with automatic rollback
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/WhatsApp_API-25D366?style=flat-square&logo=whatsapp&logoColor=white" />
+  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
+</p>
+
+<sub>AWS: Lambda/ECS · RDS · CloudFront · SES · CodeBuild</sub>
+
 <table>
   <tr>
     <td width="50%">
