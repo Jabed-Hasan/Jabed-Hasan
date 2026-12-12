@@ -125,6 +125,21 @@ A CRM, loyalty program and member app for a restaurant chain, connected to the o
 
 <sub>AWS: Lambda/ECS · RDS · CloudFront · SES · CodeBuild</sub>
 
+<p align="center">
+  <img src="./assets/dolly-dim-sum/marketing-hub.webp" alt="Dolly CRM marketing hub: messages per channel with a check that the channels add up" width="100%" />
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/dolly-dim-sum/today-dashboard.webp" alt="Today dashboard" /><br/><sub>Today dashboard</sub></td>
+    <td width="50%"><img src="./assets/dolly-dim-sum/loyalty-today.webp" alt="Loyalty today" /><br/><sub>Loyalty: points and rewards</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/dolly-dim-sum/rfm-heatmap.webp" alt="RFM heatmap" /><br/><sub>Members by recency and frequency (RFM)</sub></td>
+    <td width="50%"><img src="./assets/dolly-dim-sum/cohort-retention.webp" alt="Cohort retention" /><br/><sub>Cohort retention</sub></td>
+  </tr>
+</table>
+
 <table>
   <tr>
     <td width="50%">
