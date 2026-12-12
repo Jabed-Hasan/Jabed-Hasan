@@ -27,6 +27,7 @@
 
 - 🏢 Currently @ **ST COMP HOLDINGS** (Selangor, Malaysia 🇲🇾) — building **Anycomp**, software for Malaysia's property industry, plus AI concierge and CRM platforms
 - 🔥 Specializing in the **T3 Stack** (TypeScript · Next.js · Prisma ) and the full **Node.js** ecosystem
+- 🧩 Quick to adopt **any stack or framework** a project needs, and productive in it fast
 - 🚀 Engineering AI-driven automations and autonomous agents that transform manual workflows into intelligent, self-operating systems
 - 💳 Expert in **secure payment integrations** — Stripe, SSLCommerz 
 - 🎨 Crafting premium UIs using **Bento-box layouts** and **Glassmorphism** design patterns
