@@ -25,7 +25,7 @@
 
 > *Software Engineer with **2+ years of experience** turning complex business requirements into high-impact digital products.*
 
-- 🏢 Currently @ **ST COMP HOLDINGS** (Selangor, Malaysia 🇲🇾) — building enterprise company management & incorporation platforms
+- 🏢 Currently @ **ST COMP HOLDINGS** (Selangor, Malaysia 🇲🇾) — building **Anycomp**, software for Malaysia's property industry, plus AI concierge and CRM platforms
 - 🔥 Specializing in the **T3 Stack** (TypeScript · Next.js · Prisma ) and the full **Node.js** ecosystem
 - 🚀 Engineering AI-driven automations and autonomous agents that transform manual workflows into intelligent, self-operating systems
 - 💳 Expert in **secure payment integrations** — Stripe, SSLCommerz 
@@ -47,8 +47,8 @@
 </table>
 
 - Building **Guest Response AI**, a multilingual AI concierge and **omnichannel inbox** for hotels on WhatsApp, Messenger and Instagram
-- Architecting enterprise-grade **company management** and **Malaysian incorporation** platforms
-- Building scalable **ERP modules** for data visualization and automated corporate filing systems
+- Building **Anycomp**, software for Malaysia's property industry: 64 systems for **shopping malls, property managers, developers and REITs** on one shared platform
+- Building the **Dolly Dim Sum** restaurant CRM, loyalty program and iOS/Android member app
 - Implementing **secure digital signature** workflows and **multi-factor authentication** for international clients
 - Optimizing DB queries and application performance for **high-concurrency** environments
 
@@ -126,30 +126,30 @@ A CRM, loyalty program and member app for a restaurant chain, connected to the o
 <sub>AWS: Lambda/ECS · RDS · CloudFront · SES · CodeBuild</sub>
 
 <p align="center">
-  <img src="./assets/dolly-dim-sum/marketing-hub.webp" alt="Dolly CRM marketing hub: messages per channel with a check that the channels add up" width="100%" />
+  <img src="./assets/dolly-dim-sum/marketing-hub.webp" alt="Dolly CRM marketing hub: what is going out this week and what it brought back" width="100%" />
 </p>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/dolly-dim-sum/today-dashboard.webp" alt="Today dashboard" /><br/><sub>Today dashboard</sub></td>
-    <td width="50%"><img src="./assets/dolly-dim-sum/loyalty-today.webp" alt="Loyalty today" /><br/><sub>Loyalty: points and rewards</sub></td>
+    <td width="50%"><img src="./assets/dolly-dim-sum/campaign-analytics.webp" alt="Campaign analytics" /><br/><sub>Campaign analytics</sub></td>
+    <td width="50%"><img src="./assets/dolly-dim-sum/loyalty-today.webp" alt="Loyalty today" /><br/><sub>Loyalty today</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/dolly-dim-sum/rfm-heatmap.webp" alt="RFM heatmap" /><br/><sub>Members by recency and frequency (RFM)</sub></td>
-    <td width="50%"><img src="./assets/dolly-dim-sum/cohort-retention.webp" alt="Cohort retention" /><br/><sub>Cohort retention</sub></td>
+    <td width="50%"><img src="./assets/dolly-dim-sum/tea-leaves.webp" alt="Tea Leaves points ledger" /><br/><sub>Tea Leaves points and ledger</sub></td>
+    <td width="50%"><img src="./assets/dolly-dim-sum/vouchers.webp" alt="Vouchers" /><br/><sub>Vouchers</sub></td>
   </tr>
 </table>
 
 <table>
   <tr>
     <td width="50%">
-      <h3>🌐 Anycomp</h3>
-      <p><b>Malaysian Corporate Services Platform</b></p>
-      <p>Real-time communication portal for Company Secretaries · Stripe subscriptions & billing · Uploadcare encrypted document management · Bento-box + glassmorphism UI · AWS App Runner + S3 deployment</p>
+      <h3>🏢 Anycomp</h3>
+      <p><b>Software for the Property Industry</b></p>
+      <p>64 systems in four products: Mall · Property · Developer · Asset (REITs) · Tenant billing, turnover rent, strata billing, HDA progress billing, net property income · One platform with SSO, two-person approvals and audit trail · LHDN MyInvois e-invoicing · Hosted in Malaysia</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js" />
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/Stripe-008CDD?style=flat-square&logo=stripe&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
       </p>
       <a href="https://anycomp.com"><img src="https://img.shields.io/badge/Live-anycomp.com-blue?style=for-the-badge" /></a>
