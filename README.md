@@ -46,6 +46,7 @@
   </tr>
 </table>
 
+- Building **Guest Response AI**, a multilingual AI concierge and **omnichannel inbox** for hotels on WhatsApp, Messenger and Instagram
 - Architecting enterprise-grade **company management** and **Malaysian incorporation** platforms
 - Building scalable **ERP modules** for data visualization and automated corporate filing systems
 - Implementing **secure digital signature** workflows and **multi-factor authentication** for international clients
@@ -66,6 +67,40 @@
 ---
 
 ## 🚀 Featured Projects
+
+### 🏨 Guest Response AI: Omnichannel AI Concierge for Hotels
+
+A multilingual AI concierge (English, Malay, Chinese) that answers hotel guests on **WhatsApp, Messenger and Instagram**, live for a Malaysian eco-retreat. Staff work every chat from one real-time inbox and can take over from the AI at any time.
+
+- 🔗 **Booking engine API:** live availability and prices, dates when several villas are free together, and booking lookup that requires both the booking code and the guest's phone number
+- 🛡️ **Never invents a price:** rates come only from the live booking engine, and any price it did not produce is removed before the reply is sent
+- 📝 **AI booking capture:** villa, dates, guests and quote become a request staff confirm, and the guest gets a booking link with the dates filled in
+- 💬 **Omnichannel inbox:** staff take over chats and send photos, PDFs, quotations and WhatsApp templates
+- 🚨 **Staff alerts:** complaints, payments and emergencies shown live and sent to staff phones on WhatsApp, with repeats grouped
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+  <img src="https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=flat-square&logo=whatsapp&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="./assets/guest-response-ai/inbox.webp" alt="Guest Response AI omnichannel inbox: the AI quotes a live price and sends a pre-filled booking link" width="100%" />
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/guest-response-ai/staff-takeover.webp" alt="Staff take over a chat from the AI" /><br/><sub>Staff take over from the AI</sub></td>
+    <td width="50%"><img src="./assets/guest-response-ai/alerts.webp" alt="Staff alerts" /><br/><sub>Staff alerts</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/guest-response-ai/knowledge-base.webp" alt="Knowledge base editor" /><br/><sub>Knowledge base: staff approve what the AI may say</sub></td>
+    <td width="50%"><img src="./assets/guest-response-ai/ai-control.webp" alt="AI Control" /><br/><sub>AI Control per channel</sub></td>
+  </tr>
+</table>
 
 <table>
   <tr>
