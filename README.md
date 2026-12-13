@@ -141,6 +141,39 @@ A CRM, loyalty program and member app for a restaurant chain, connected to the o
   </tr>
 </table>
 
+### 🏝️ Cahaya Asah Resort: Tioman Island Resort Website
+
+The website of a boutique eco-resort on Tioman Island, Malaysia, with dozens of videos and hundreds of photos, running on Cloudflare's edge. **Live:** [cahaya-tioman.com](https://www.cahaya-tioman.com)
+
+- 🎬 **Video-rich pages:** a drone hero, video sections for the pools, reef, waterfall slide and island life, and a 10-clip video gallery
+- 🛏️ **Rooms & booking:** five room types, activities, weddings, packages and island guides, with direct booking and WhatsApp
+- ☁️ **Media CDN:** 449 files (1.65 GB, 388 photos and 59 videos) moved from S3 and CloudFront to **Cloudflare R2**, each checked against its checksum
+- ⚡ **Fast loading:** videos download only when they scroll into view (a phone used to pull about 32 MB of video before scrolling); media is cached at the edge for a year, and range requests let videos stream and seek
+- 🔍 **SEO:** a Malay version of the home page, an image sitemap, structured data and a Cloudflare Analytics visitor dashboard
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js_16-black?style=flat-square&logo=next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare_Workers_%26_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="./assets/cahaya-resort/home.webp" alt="Cahaya Asah Resort homepage" width="100%" />
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/cahaya-resort/video-drone.webp" alt="Drone video section" /><br/><sub>Drone video, streamed from R2</sub></td>
+    <td width="50%"><img src="./assets/cahaya-resort/video-crystal-waters.webp" alt="Swim in Crystal Waters video section" /><br/><sub>Video clips that load only on screen</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/cahaya-resort/video-island-in-motion.webp" alt="The Island, in Motion video gallery" /><br/><sub>10-clip video gallery</sub></td>
+    <td width="50%"><img src="./assets/cahaya-resort/video-waterfall-slide.webp" alt="Waterfall pool and slide videos" /><br/><sub>Waterfall slide video polaroids</sub></td>
+  </tr>
+</table>
+
 <table>
   <tr>
     <td width="50%">
